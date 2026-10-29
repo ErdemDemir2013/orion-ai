@@ -3,9 +3,11 @@ import time
 def welcome():
     print("     HELLO WELCOME TO ORION")
 def soru():
+
+
     client = OpenAI(
-        api_key="none",
-        base_url="http://localhost:11434/v1",
+        base_url="http://192.168.1.30:11434/v1",
+        api_key="ollama"
     )
     prompt = input("Ask orion> ")
     print("modele bağlandı")
