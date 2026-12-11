@@ -1,0 +1,7 @@
+# Exe dosyaları (GitHub Releases'te duruyor)
+*.exe
+
+# PyInstaller çıktıları
+build/
+dist/
+*.spec
