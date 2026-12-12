@@ -17,6 +17,7 @@ Orion, terminalde çalışan, **tamamen yerel** bir yapay zekâ sohbet asistanı
 - [Proje Yapısı](#-proje-yapısı)
 - [Bilinen Sınırlamalar](#-bilinen-sınırlamalar)
 - [Sorun Giderme](#-sorun-giderme)
+- [Lisans](#-lisans)
 
 ---
 
@@ -213,6 +214,14 @@ orion-ai/
 | `ModuleNotFoundError: No module named 'openai'` | Paket yüklü değil | `pip install openai` |
 | Cevap çok geç geliyor | Model büyük veya donanım yetersiz | Daha küçük bir temel model kullanın (ör. `gemma3:1b`) |
 | macOS: *"geliştirici doğrulanamadı"* | Uygulama imzasız | `xattr -d com.apple.quarantine orion` |
+
+---
+
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+
+Orion'un kullandığı temel model **Gemma 3** (`gemma3:4b`) bu depoda yer almaz ve Google'ın [Gemma Kullanım Koşulları](https://ai.google.dev/gemma/terms)'na tabidir. Modeli Ollama ile indirdiğinizde bu koşullar geçerli olur.
 
 ---
 
